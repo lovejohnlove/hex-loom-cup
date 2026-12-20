@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111418">
+  <meta name="description" content="A small, transparent rule-based conversation experiment about Now, consciousness, reality, LL, and infinity.">
+  <title>Time Loom — Liminal Engine</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <p class="eyebrow">A local conversation experiment · version 0.1.0</p>
+      <h1>Time Loom <span>/</span> Liminal Engine</h1>
+      <p class="intro">A small rule-based engine for testing how words return, change, and make distinctions in a conversation about consciousness, reality, time, LL, and infinity.</p>
+      <div class="principle" role="note">
+        <strong>What is:</strong> all that is. <span class="separator">·</span> <strong>Now:</strong> a distinction within it.
+        <span class="source-note">A starting formulation from the existing Time Loom conversation record, not a settled theory.</span>
+      </div>
+    </header>
+
+    <section class="workspace" aria-labelledby="conversation-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The conversation</p>
+          <h2 id="conversation-heading">Make a cut; keep its edges visible.</h2>
+        </div>
+        <span class="engine-badge">Fixed rules · no model</span>
+      </div>
+
+      <div class="starters" aria-label="Starter thoughts">
+        <button type="button" data-starter="What is now?">What is now?</button>
+        <button type="button" data-starter="When does a word become part of shared reality?">Words and shared reality</button>
+        <button type="button" data-starter="What might LL mark beside infinity?">LL beside infinity</button>
+        <button type="button" data-starter="What would count as evidence of consciousness here?">Consciousness and evidence</button>
+      </div>
+
+      <div id="transcript" class="transcript" aria-live="polite" aria-relevant="additions text" aria-label="Conversation transcript">
+        <article class="message message--engine">
+          <p class="message__label">Rule reply · Welcome</p>
+          <p class="message__body">Put a thought into the loom. Each reply shows the rule that produced it. The engine can echo words; it cannot settle what they mean.</p>
+          <p class="message__detail">Your words stay in this browser session until you clear or leave the page.</p>
+        </article>
+      </div>
+
+      <form id="turn-form" class="composer">
+        <label for="turn-input">Your next thought <span>(up to 2,000 characters)</span></label>
+        <textarea id="turn-input" name="thought" rows="3" maxlength="2000" placeholder="Try a question, a distinction, or a word you want to follow…" required></textarea>
+        <div class="composer__actions">
+          <p id="status" class="status" role="status">Ready · session memory only</p>
+          <button class="send-button" type="submit">Send to the Loom</button>
+        </div>
+      </form>
+
+      <div class="session-actions">
+        <button type="button" id="clear-session" class="quiet-button">Clear this session</button>
+        <button type="button" id="export-transcript" class="quiet-button">Export transcript</button>
+      </div>
+    </section>
+
+    <section class="reading-grid" aria-label="How to read the experiment">
+      <article class="reading-card">
+        <p class="eyebrow">A distinction, not a verdict</p>
+        <h2>LL stays LL.</h2>
+        <p>The double-L mark is kept separate from αα and from ∞. Their relationship remains an open question unless the conversation makes a further cut.</p>
+      </article>
+      <article class="reading-card">
+        <p class="eyebrow">A modest engine</p>
+        <h2>Rules are visible.</h2>
+        <p>Replies come from a short table of patterns in <code>engine.mjs</code>. There is no generative model, account, analytics, API call, or automatic transcript storage; turn text stays in browser memory.</p>
+      </article>
+      <article class="reading-card">
+        <p class="eyebrow">An independent starting point</p>
+        <h2>Portable by design.</h2>
+        <p>The experiment runs from these static files and can be hosted or copied elsewhere. GitHub is the current repository host, not a source of evidence or intellectual authority.</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <p>Exploration, not a scientific finding. Rule replies are not evidence of machine consciousness or a theory of reality.</p>
+      <p><a href="../../">Return to the repository’s existing home page</a></p>
+      <p>Original prototype: John Young / @joack, with Cue. <a href="./LICENSE.md">CC BY-NC-SA 4.0</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>

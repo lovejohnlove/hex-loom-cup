@@ -62,3 +62,9 @@ Cup squarely on the table. Workspace primed.
 This is a quick node project template for demoing Codespaces. It is based on the [Azure node sample](https://github.com/Azure-Samples/nodejs-docs-hello-world). It's great!!!
 
 Point your browser to [Quickstart for GitHub Codespaces](https://docs.github.com/en/codespaces/getting-started/quickstart) for a tour of using Codespaces with this repo.
+
+## Time Loom / Liminal Engine dialogue prototype
+
+A local, deterministic conversation experiment about consciousness, reality, time/Now, LL, and infinity is available at [`public/time-loom-lab/`](public/time-loom-lab/). Read its [design and provenance note](docs/liminal-engine-prototype-2026-12-20.md) and the existing [“What Is and Now” conversation record](docs/what-is-and-now-combined.md). The engine uses explicit rules rather than an external model; session text stays in browser memory unless the user chooses to export it. It is exploratory, not evidence of machine consciousness or a scientific finding. The new prototype contribution is licensed CC BY-NC-SA 4.0; its scoped [license notice](public/time-loom-lab/LICENSE.md) leaves the existing conversation record and other repository material under their prior terms.
+
+Run the focused checks with `npm test`. On the existing Express app, open `/time-loom-lab/`. The files are static and can be copied or hosted elsewhere; GitHub is the current repository host, not an authority on the ideas.
